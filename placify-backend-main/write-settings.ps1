@@ -1,0 +1,3 @@
+$xml = '<settings xmlns="http://maven.apache.org/SETTINGS/1.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0 https://maven.apache.org/xsd/settings-1.0.0.xsd"><profiles><profile><id>ssl-fix</id><activation><activeByDefault>true</activeByDefault></activation><properties><maven.wagon.http.ssl.insecure>true</maven.wagon.http.ssl.insecure><maven.wagon.http.ssl.allowall>true</maven.wagon.http.ssl.allowall><maven.wagon.http.ssl.ignore.validity.dates>true</maven.wagon.http.ssl.ignore.validity.dates></properties></profile></profiles></settings>'
+Set-Content -Path "C:\Users\sriva\.m2\settings.xml" -Value $xml
+Write-Output "settings.xml written"
